@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="209 43 546 620" width="546" height="620">
+  <defs>
+    <linearGradient id="bolt" gradientUnits="userSpaceOnUse" x1="0" y1="43" x2="0" y2="663">
+      <stop stop-color="#aa0c13"/>
+      <stop offset="1" stop-color="#f80102"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bolt)" d="M437 43H525L392 282L552 279L271 663L317 421L209 435Z"/>
+  <path fill="#fefefe" d="M529 55L755 451L652 440L605 358L506 360L555 290H577L483 137Z"/>
+</svg>

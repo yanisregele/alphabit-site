@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 932 608" overflow="visible">
+  <defs>
+    <radialGradient id="g" cx=".5" cy=".5" r=".5" gradientTransform="translate(.5 .5) scale(1 1) translate(-.5 -.5)">
+      <stop offset=".1637931034" stop-color="#000000" />
+      <stop offset="1" stop-color="rgba(0,0,0,0)" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <path d="M466 0C723.365 0 932 136.105 932 304S723.365 608 466 608 0 471.895 0 304 208.635 0 466 0Z" fill="url(#g)" />
+</svg>
