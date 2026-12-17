@@ -1,4 +1,4 @@
-:HL["/alphabit-site/_next/static/css/0297d2c7e92f499a.css","style"]
+:HL["/alphabit-site/_next/static/css/c50cd0756bbdf847.css","style"]
 :HL["/alphabit-site/_next/static/css/7f97853fff0a7b03.css","style"]
 :HL["/alphabit-site/fonts/PfdOpgzFf7N2Uye9JX7xRKYTgSc-f96b1a5d16.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 :HL["/alphabit-site/fonts/CnMzVKZxLPB68RITfNGUfLe65m4-62f732522b.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2","media":"(max-width:809px)"}]
@@ -6,4 +6,4 @@
 :HL["/alphabit-site/fonts/qITWJ2WdG0wrgQPDb8lvnYnTXDg-b12af1963f.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"W77WOjCtCFYNDmAPBHNsO","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"0ItoKSybYu0ohl5-y67kn","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
