@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 363 94">
+ <defs>
+  <linearGradient id="ruby" x2="0" y2="1"><stop stop-color="#ff485b"/><stop offset=".6" stop-color="#fb183c"/><stop offset="1" stop-color="#d3092c"/></linearGradient>
+  <linearGradient id="silver" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".64" stop-color="#fff"/><stop offset="1" stop-color="#e4e3ec"/></linearGradient>
+ </defs>
+ <g fill-rule="evenodd" transform="translate(21 0) skewX(-12)">
+  <path fill="url(#silver)" d="M1 7h56v18H24v13h25v18H24v29H1zM62 7h56v18h-14v60H81V25H62z
+   M188 34l-22 4q-1-14-11-14-13 0-13 22t13 22q10 0 12-15l22 4q-4 30-35 30-36 0-36-41t37-41q29 0 33 29Z"/>
+  <path fill="url(#ruby)" d="M232 5h20v80h-19v-6q-5 8-16 8-24 0-24-30 0-31 24-31 10 0 15 7z
+    M232 56q0-14-9-14-10 0-10 14 0 15 10 15 9 0 9-15Z
+    M259 5h21v80h-21z
+    M344 61h-38q1 12 11 12 7 0 10-6l16 5q-5 15-27 15-32 0-32-31 0-30 31-30 31 0 29 35Z
+    M306 50h18q0-10-9-10t-9 10Z"/>
+ </g>
+</svg>
+

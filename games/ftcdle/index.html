@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#110a0e">
+  <title>FTCdle • AlphaBit #19120</title>
+  <link rel="icon" href="assets/bolt.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="teams.js"></script>
+  <script defer src="game.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 4.7 2.45Q12 12.5 12 13.7M12 17h.01"/></symbol>
+    <symbol id="stats" viewBox="0 0 24 24"><rect x="2" y="12" width="4.5" height="9" rx="1"/><rect x="10" y="3" width="4.5" height="18" rx="1"/><rect x="18" y="8" width="4.5" height="13" rx="1"/></symbol>
+    <symbol id="infinite" viewBox="0 0 24 24"><path d="M12 12C9.4 8.6 8.2 7 5.7 7a5 5 0 0 0 0 10C10.7 17 13.3 7 18.3 7a5 5 0 0 1 0 10c-2.5 0-3.7-1.6-6.3-5Z"/></symbol>
+    <symbol id="date" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7.5 3v4m9-4v4M3 10h18m-13 4h1m3 0h1m3 0h.1M8 17.5h1m3 0h1"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.4" cy="10.4" r="7.5"/><path d="m16 16 5.5 5.5"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="people" viewBox="0 0 24 24"><circle cx="9" cy="7.5" r="3.5"/><path d="M2 20v-1a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v1m0-16a3.5 3.5 0 0 1 0 7m2 3a5 5 0 0 1 4 5v1"/></symbol>
+    <symbol id="number" viewBox="0 0 24 24"><path d="M10 3 6 21M18 3l-4 18M4 9h17M3 15h17"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 5 5L19 7"/></symbol>
+    <symbol id="x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
+    <symbol id="reset" viewBox="0 0 24 24"><path d="M3 4v6h6M3.3 10a9 9 0 1 1 .8 6"/></symbol>
+    <symbol id="enter" viewBox="0 0 24 24"><path d="M20 5v8a2 2 0 0 1-2 2H4m5-5-5 5 5 5"/></symbol>
+    <symbol id="trophy" viewBox="0 0 24 24"><path d="M6.5 3h11v6a5.5 5.5 0 0 1-11 0zM6.5 5H3v2a5 5 0 0 0 4.5 5m10-7H21v2a5 5 0 0 1-4.5 5M12 15v3m-4 3h8m-6-3h4"/></symbol>
+  </svg>
+  <div class="blueprint" aria-hidden="true">
+    <img class="gears" src="assets/gears.svg" alt="">
+    <img class="motor" src="assets/motor.svg" alt="">
+    <img class="claw" src="assets/claw.svg" alt="">
+    <img class="wheel" src="assets/wheel.svg" alt="">
+  </div>
+  <main>
+    <header>
+      <a class="back" href="../" aria-label="Înapoi la jocuri"><svg aria-hidden="true"><use href="#right"/></svg><span>Jocuri</span></a>
+      <h1><img class="title" src="assets/title.svg" alt="FTCdle"></h1>
+      <p>Ghicește echipa FTC din România</p>
+    </header>
+    <section aria-labelledby="round">
+      <h2 class="sr" id="round">Echipa zilei</h2>
+      <nav aria-label="Opțiuni joc">
+        <button id="dailyBtn" aria-pressed="true"><svg><use href="#date"/></svg>Echipa zilei</button>
+        <button id="modeBtn" aria-pressed="false"><svg><use href="#infinite"/></svg>Antrenament</button>
+        <button id="statsBtn" aria-label="Statistici" title="Statistici"><svg><use href="#stats"/></svg><span>Statistici</span></button>
+        <button id="rulesBtn" aria-label="Cum se joacă" title="Cum se joacă"><svg><use href="#help"/></svg><span>Cum se joacă</span></button>
+      </nav>
+      <form id="form" autocomplete="off">
+        <svg><use href="#search"/></svg>
+        <input id="query" type="text" role="combobox" aria-label="Caută o echipă după nume sau număr" aria-autocomplete="list" aria-expanded="false" aria-controls="options" placeholder="Caută o echipă după nume sau număr..." spellcheck="false">
+        <button class="primary" type="submit" aria-label="Ghicește"><span>Ghicește</span><svg><use href="#right"/></svg></button>
+        <div id="menu" hidden>
+          <div id="options" role="listbox" aria-label="Echipe"></div>
+          <div id="message" role="status"></div>
+        </div>
+      </form>
+      <div id="finish" hidden>
+        <svg aria-hidden="true"><use href="#trophy"/></svg>
+        <div><strong id="outcome"></strong><p id="reveal"></p></div>
+        <button id="again" class="primary"></button>
+      </div>
+      <div class="board" role="table" aria-label="Indiciile primite">
+        <div class="columns" role="row">
+          <div role="columnheader"><svg><use href="#people"/></svg>Echipă</div>
+          <div role="columnheader"><svg><use href="#number"/></svg><span>Nr. <span class="long">internațional</span><span class="short">int.</span></span></div>
+          <div role="columnheader"><svg><use href="#date"/></svg>Rookie Year</div>
+          <div role="columnheader"><svg><use href="#pin"/></svg>Regiune</div>
+        </div>
+        <div id="grid" role="rowgroup"></div>
+      </div>
+      <footer>
+        <div class="attempts">Încercări <b id="count">0/6</b><div id="segments" aria-hidden="true"></div></div>
+        <div class="timer"><svg><use href="#clock"/></svg><span>Următoarea echipă în</span><b id="time"></b></div>
+        <button id="newGame" hidden><svg><use href="#reset"/></svg>Altă echipă</button>
+      </footer>
+    </section>
+    <div class="legend">
+      <span><i class="yes"><svg><use href="#check"/></svg></i>Corect</span>
+      <span><i class="no"><svg><use href="#x"/></svg></i>Greșit</span>
+      <span><i class="hint"><svg><use href="#up"/></svg></i>Mai mare</span>
+      <span><i class="hint"><svg><use href="#down"/></svg></i>Mai mic</span>
+    </div>
+    <a class="credit" href="../../"><img src="assets/bolt.svg" alt="">AlphaBit <span>#19120</span></a>
+    <p id="live" class="sr" role="status"></p>
+    <noscript>Activează JavaScript pentru a juca FTCdle.</noscript>
+  </main>
+
+  <dialog id="rules" aria-labelledby="rulesTitle">
+    <button class="close" aria-label="Închide"><svg><use href="#x"/></svg></button>
+    <h2 id="rulesTitle"><svg aria-hidden="true"><use href="#help"/></svg>Cum se joacă</h2>
+    <p>Ai <b>6 încercări</b> să ghicești echipa. Scrie un nume sau un număr internațional și alege o echipă din listă. Poți folosi și tastele ↑, ↓ și Enter.</p>
+    <p>După fiecare încercare, compară indiciile cu echipele pe care le cunoști.</p>
+    <ul>
+      <li><i class="yes"><svg><use href="#check"/></svg></i>Valoarea este corectă.</li>
+      <li><i class="no"><svg><use href="#x"/></svg></i>Echipa sau regiunea este diferită.</li>
+      <li><i class="hint"><svg><use href="#up"/></svg></i>Caută un număr mai mare sau un an mai recent.</li>
+      <li><i class="hint"><svg><use href="#down"/></svg></i>Caută un număr mai mic sau un an mai vechi.</li>
+    </ul>
+    <p>Toți jucătorii primesc aceeași echipă la miezul nopții, ora României. În antrenament poți juca oricâte runde vrei, fără să îți schimbi statisticile zilnice.</p>
+    <small>Cele <span id="teamCount"></span> de echipe și regiunile lor sunt din sezonul 2026–2027, conform <a href="https://www.natie.ro/teams/" target="_blank" rel="noopener">Nație Prin Educație</a>. „Rookie Year” este anul de debut înregistrat de <a href="https://ftc-events.firstinspires.org/2026/region/RO" target="_blank" rel="noopener">FIRST</a> pentru numărul internațional al echipei. Poate diferi de anul înființării.</small>
+  </dialog>
+  <dialog id="statistics" aria-labelledby="statsTitle">
+    <button class="close" aria-label="Închide"><svg><use href="#x"/></svg></button>
+    <h2 id="statsTitle"><svg aria-hidden="true"><use href="#stats"/></svg>Statistici zilnice</h2>
+    <div id="summary"></div>
+    <h3>Victorii după numărul de încercări</h3>
+    <div id="distribution"></div>
+    <small id="saveInfo">Rezultatele se păstrează în acest browser.</small>
+  </dialog>
+  <dialog id="copy" aria-labelledby="copyTitle">
+    <button class="close" aria-label="Închide"><svg><use href="#x"/></svg></button>
+    <h2 id="copyTitle">Rezultatul tău</h2>
+    <p>Poți copia textul de mai jos fără să dezvălui echipa zilei.</p>
+    <textarea id="resultText" aria-label="Rezultat de copiat" rows="8" readonly></textarea>
+  </dialog>
+</body>
+</html>
